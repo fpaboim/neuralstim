@@ -1,0 +1,8 @@
+matplotlib==3.10.9
+cycler==0.12.1
+numpy==2.2.6
+psychopy==2026.1.3
+psychopy-legacy==1.2.1
+psychtoolbox==3.0.19.14
+sounddevice==0.5.5
+scipy==1.14.1
